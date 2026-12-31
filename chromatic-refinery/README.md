@@ -39,6 +39,3 @@ Chromatic Refinery works with **no AI** out of the box. AI engines are optional 
 - Hardening lowers prompt-injection risk but **cannot remove it**. Use the **Test Bench** with adversarial inputs to test your prompts against an AI engine.
 - All user and model text is rendered safely as plain text (`textContent`), never as raw HTML.
 - No analytics, accounts, or tracking.
-
-oyment**.
-3. Set **Source** to `Deploy from a branch`, select `main` and `/ (root)`, and click **Save**.
