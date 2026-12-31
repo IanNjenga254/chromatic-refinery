@@ -40,8 +40,5 @@ Chromatic Refinery works with **no AI** out of the box. AI engines are optional 
 - All user and model text is rendered safely as plain text (`textContent`), never as raw HTML.
 - No analytics, accounts, or tracking.
 
-## Deploy to GitHub Pages
-
-1. Push `index.html`, `README.md`, `CONTRIBUTING.md`, and `LICENSE` to a GitHub repository.
-2. Go to **Settings → Pages → Build and deployment**.
+oyment**.
 3. Set **Source** to `Deploy from a branch`, select `main` and `/ (root)`, and click **Save**.
